@@ -13,4 +13,4 @@ When you send a `threads.net` link, prepend `fix` to make `fixthreads.net` and t
 
 ## Support
 
-If you need support, feel free to reach out to me via email @ [milan@milanm.org](mailto:milan@milanm.org) or join the [Discord server](https://discord.gg/aZCMEnp3CP).
+If you need support, feel free to reach out to me via email @ [milan@milanm.org](mailto:milan@milanm.org).
